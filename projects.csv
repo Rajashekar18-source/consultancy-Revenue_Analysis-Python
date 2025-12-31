@@ -1,0 +1,4 @@
+project_id,client_id,consultant,project_type,status
+P001,C001,John,Retainer,Completed
+P002,C002,Alice,One-Time,Ongoing
+P003,C003,Rahul,Retainer,Completed
